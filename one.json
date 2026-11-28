@@ -4,14 +4,14 @@
  "discount": 12.9,
  "live": {
   "since": "2026-08-18",
-  "quota": 1.0033,
-  "pct": 0.33,
+  "quota": 1.0029,
+  "pct": 0.29,
   "btc": 0.08613581,
   "sats": 8613581,
-  "nav": 50410.59,
+  "nav": 50394.67,
   "sigillo": {
-   "data": "2026-11-27",
-   "tx": "0x81874c578b20df37a0d8eaac8eebdec606f7b2dc9a75fee0e09cdd8efb0208b0"
+   "data": "2026-11-28",
+   "tx": "0x2d64972c9558329b3e606f2d79ceff4b9d7f4de9e83d1adb6a5711a08ee56712"
   }
  }
 }
