@@ -1,5 +1,5 @@
 {
-  "quote_totali": 88813.26569412586,
+  "quote_totali": 89667.05686650726,
   "pt": [
     {
       "nome": "sUSDe",
@@ -10,28 +10,28 @@
       "scadenza": "2027-02-25"
     }
   ],
-  "btc_qty": 0.015553830781674527,
+  "btc_qty": 0.015709620900253272,
   "cassa_pt_usdc": 0.0,
-  "ultimo_ciclo": "2026-11-29",
+  "ultimo_ciclo": "2026-11-30",
   "eventi_giorno": {
-    "data": "2026-11-29",
+    "data": "2026-11-30",
     "eventi": [
-      "Accumulo: 9.05 USDC -> 0.00015425 BTC @ 58,661",
-      "Nessun ingresso oggi"
+      "Accumulo: 9.28 USDC -> 0.00015579 BTC @ 59,591",
+      "Sottoscrizione: 880 USDC @ quota 1.0307 -> 853.79 quote | sUSDe 231, sUSDS 326, USDY 322"
     ]
   },
   "paniere": {
     "sUSDS": {
-      "qty": 30559.72663742856,
-      "principal_usdc": 34165.93752949694
+      "qty": 30848.56016517052,
+      "principal_usdc": 34492.28033480182
     },
     "USDY": {
-      "qty": 29284.694726731264,
-      "principal_usdc": 33821.93823211589
+      "qty": 29560.75791950978,
+      "principal_usdc": 34144.2169905593
     },
     "sUSDe": {
-      "qty": 15301.214874038036,
-      "principal_usdc": 19290.8079640236
+      "qty": 15482.751537191578,
+      "principal_usdc": 19522.186400275314
     }
   },
   "formazione": [
@@ -41,12 +41,12 @@
   ],
   "sfidanti": {},
   "pesi_target": {
-    "sUSDe": 0.2214,
-    "sUSDS": 0.3913,
-    "USDY": 0.3873
+    "sUSDe": 0.2217,
+    "sUSDS": 0.3911,
+    "USDY": 0.3872
   },
   "scaglione": {
-    "aum": 91516.76,
+    "aum": 91539.54,
     "posizioni_max": 3,
     "tetto_emittente": 0.4
   },
