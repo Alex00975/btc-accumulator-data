@@ -2,7 +2,7 @@
  "prodotto": "BYA One",
  "stato": "live paper test (simulazione, nessun fondo reale)",
  "nota": "Ogni giornata e' sigillata on-chain su Sepolia (catena propria del One).",
- "generato_utc": "2026-12-04T16:25:48+00:00",
+ "generato_utc": "2026-12-05T15:56:49+00:00",
  "giorni": [
   {
    "data": "2026-08-18",
@@ -975,6 +975,15 @@
    "nav_usdc": 50692.02,
    "quote": 51164.3376,
    "sigillo_tx": "0x5bc3bad24a0617e006d55ea9d1be971db9d5f8469324f29efc3e310c1501a283"
+  },
+  {
+   "data": "2026-12-04",
+   "quota": 0.985775,
+   "sats": 8784783,
+   "btc": 0.08784783,
+   "nav_usdc": 50238.26,
+   "quote": 50963.2297,
+   "sigillo_tx": "0x08e92b49a4f33974c9e6375ba4d59391fe966ddaa602c685a54e8121461c6169"
   }
  ]
 }
