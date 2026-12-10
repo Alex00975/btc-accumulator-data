@@ -1,17 +1,17 @@
 {
- "date": "2026-12-09",
- "y3": 4.81,
- "discount": 13.1,
+ "date": "2026-12-10",
+ "y3": 4.74,
+ "discount": 13.0,
  "live": {
   "since": "2026-08-18",
-  "quota": 0.9884,
-  "pct": -1.16,
+  "quota": 0.9831,
+  "pct": -1.69,
   "btc": 0.09111991,
   "sats": 9111991,
-  "nav": 51383.54,
+  "nav": 51108.29,
   "sigillo": {
-   "data": "2026-12-08",
-   "tx": "0x12952ad2aba9c3494fa4ffc2dfde0668248a64e9d4e0a30b94c8befdf35428b4"
+   "data": "2026-12-10",
+   "tx": "0x0b6fd3c2f4eed2763fb0fa912effb8a9bbc67742e9d169d0517afe9212279cf4"
   }
  }
 }
