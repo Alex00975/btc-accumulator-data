@@ -2,7 +2,7 @@
  "prodotto": "BTC Accumulator",
  "stato": "live paper test (simulazione, nessun fondo reale)",
  "nota": "Ogni giornata e' sigillata on-chain su Sepolia: l'impronta del registro e' verificabile per sempre.",
- "generato_utc": "2026-12-12T22:44:56+00:00",
+ "generato_utc": "2026-12-13T22:18:43+00:00",
  "giorni": [
   {
    "data": "2026-07-23",
@@ -1101,6 +1101,15 @@
    "btc_accumulati": 0.01819991,
    "sottoscrizioni_simulate_usdc": 0.0,
    "sigillo_tx": "0xdee6f1470dd8c77b8e503977fb0df0f377b16caa8f627731ca2f45d8d6616e93"
+  },
+  {
+   "data": "2026-12-13",
+   "quota": 1.030129,
+   "quote_circolanti": 97240.11,
+   "tvl_usdc": 100169.85,
+   "btc_accumulati": 0.01846531,
+   "sottoscrizioni_simulate_usdc": 0.0,
+   "sigillo_tx": "0xfc6b2fbec63f1889e6b7f4838792def045d3a41c3bfc71e584da9dd18de5104a"
   }
  ]
 }

@@ -10,27 +10,27 @@
       "scadenza": "2027-02-25"
     }
   ],
-  "btc_qty": 0.01819991258213917,
+  "btc_qty": 0.018465307665549154,
   "cassa_pt_usdc": 0.0,
-  "ultimo_ciclo": "2026-12-12",
+  "ultimo_ciclo": "2026-12-13",
   "eventi_giorno": {
-    "data": "2026-12-12",
+    "data": "2026-12-13",
     "eventi": [
-      "Accumulo: 7.95 USDC -> 0.00016664 BTC @ 47,699",
+      "Accumulo: 12.69 USDC -> 0.00026540 BTC @ 47,819",
       "Nessun ingresso oggi"
     ]
   },
   "paniere": {
     "sUSDS": {
-      "qty": 33270.311093076554,
+      "qty": 33265.99864270767,
       "principal_usdc": 37246.198877826595
     },
     "USDY": {
-      "qty": 32206.30839562994,
+      "qty": 32202.975011102593,
       "principal_usdc": 37246.198877826595
     },
     "sUSDe": {
-      "qty": 16995.667995439446,
+      "qty": 16992.49611534233,
       "principal_usdc": 21466.285969983244
     }
   },
@@ -46,7 +46,7 @@
     "USDY": 0.388
   },
   "scaglione": {
-    "aum": 100154.19,
+    "aum": 100169.87,
     "posizioni_max": 3,
     "tetto_emittente": 0.4
   },
