@@ -1,5 +1,5 @@
 {
-  "quote_totali": 97725.48578874556,
+  "quote_totali": 98502.42317924595,
   "pt": [
     {
       "nome": "sUSDe",
@@ -10,28 +10,31 @@
       "scadenza": "2027-02-25"
     }
   ],
-  "btc_qty": 0.018634785462961805,
+  "btc_qty": 0.01907345977212761,
   "cassa_pt_usdc": 0.0,
-  "ultimo_ciclo": "2026-12-14",
+  "ultimo_ciclo": "2026-12-16",
   "eventi_giorno": {
-    "data": "2026-12-14",
+    "data": "2026-12-16",
     "eventi": [
-      "Accumulo: 8.02 USDC -> 0.00016948 BTC @ 47,321",
-      "Sottoscrizione: 500 USDC @ quota 1.0301 -> 485.38 quote | sUSDe 143, sUSDS 178, USDY 178"
+      "Commissioni e uscite ACCESE (massimo della quota 1.0319: solo informazione, la commissione del 28/11 non lo usa)",
+      "Commissione di gestione (0,20% l'anno): 1.09 USDC tolti dal rendimento del giorno",
+      "Commissione di performance (12% del rendimento): 2.78 USDC tolti dal rendimento del giorno",
+      "Accumulo: 19.28 USDC -> 0.00043867 BTC @ 43,961",
+      "Sottoscrizione: 800 USDC @ quota 1.0297 -> 776.94 quote | sUSDe 192, USDY 304, sUSDS 304"
     ]
   },
   "paniere": {
     "sUSDS": {
-      "qty": 33423.37326684788,
-      "principal_usdc": 37424.67719949973
+      "qty": 33687.18961086778,
+      "principal_usdc": 37728.519327387985
     },
     "USDY": {
-      "qty": 32353.937999689257,
-      "principal_usdc": 37424.67719949973
+      "qty": 32609.860693892635,
+      "principal_usdc": 37728.51932738799
     },
     "sUSDe": {
-      "qty": 17104.213013588997,
-      "principal_usdc": 21609.329326636966
+      "qty": 17250.821009629526,
+      "principal_usdc": 21801.64507086045
     }
   },
   "formazione": [
@@ -41,12 +44,12 @@
   ],
   "sfidanti": {},
   "pesi_target": {
-    "sUSDe": 0.2242,
-    "sUSDS": 0.3879,
-    "USDY": 0.3879
+    "sUSDe": 0.2244,
+    "USDY": 0.3878,
+    "sUSDS": 0.3878
   },
   "scaglione": {
-    "aum": 100169.13,
+    "aum": 100626.39,
     "posizioni_max": 3,
     "tetto_emittente": 0.4
   },
@@ -55,5 +58,12 @@
     "qty": null,
     "principal_usdc": 0.0
   },
-  "congelate": {}
+  "congelate": {},
+  "hwm": 1.031913,
+  "quota_sopra_massimo": false,
+  "fee_gestione_arretrata": 0.0,
+  "fee_gestione_cum": 1.0935,
+  "fee_performance_cum": 2.7788,
+  "uscite_attive_dal": "2026-12-16",
+  "ultimo_ciclo_ts": "2026-12-16T12:16:05+00:00"
 }
