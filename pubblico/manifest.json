@@ -1,8 +1,8 @@
 {
  "prodotto": "BYA Core (paper test)",
- "sigillo_del": "2026-12-20T07:55:50+00:00",
- "digest_sha256": "5b83f96516fb0308c1a319a78751c79cf9be6e4e0a82d1fb7e14c9d0620f3c6e",
- "tx": "0x603666b17d7940a9038e91383c6f58ee423ec98d3aebc9a2917d5d2ceb8125e1",
+ "sigillo_del": "2026-12-21T14:56:04+00:00",
+ "digest_sha256": "34bcd63a7e65781d5499b04c243369d7ab14bb552448eb6af25ef9e20a50a7de",
+ "tx": "0x654ebd0c396aef589c81eea6ada98acf4c845d8667c86470cdacf9f3ad7b3ae3",
  "ordine_concatenazione": [
   "registro.json",
   "operazioni.csv",
@@ -10,8 +10,8 @@
  ],
  "nota": "sigilli.csv e' com'era PRIMA della riga dell'ultimo sigillo (l'impronta copre lo stato precedente).",
  "sha256_singoli": {
-  "registro.json": "4a56014a0df87fbe0fbfa163aa802274a6182fca2ba307cf68c50fb77e074d56",
-  "operazioni.csv": "208ade17df0a95637a83ae17e12b54476faf0cd3331b2d0a699e6055445c7389",
-  "sigilli.csv": "c97402ba3121c6b2a073cb0189656b474626b2b94c621ae01c35ca42d857e59a"
+  "registro.json": "b8c449289ea90616082ae33a52c54e8a970cdf0f0f67179154065e47bb8cc776",
+  "operazioni.csv": "6585837c1b62e92ddffe3f59a10447193a666a1b0dc79e6af5ab7b1bfec7a9d5",
+  "sigilli.csv": "6296568ad3ad62d9cef444bd31eed369b308780f231530ca2e21ecc15df9aaba"
  }
 }
