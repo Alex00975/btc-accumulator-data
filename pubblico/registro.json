@@ -10,29 +10,29 @@
       "scadenza": "2027-02-25"
     }
   ],
-  "btc_qty": 0.02038717698806239,
+  "btc_qty": 0.020590713842328974,
   "cassa_pt_usdc": 0.0,
-  "ultimo_ciclo": "2026-12-23",
+  "ultimo_ciclo": "2026-12-24",
   "eventi_giorno": {
-    "data": "2026-12-23",
+    "data": "2026-12-24",
     "eventi": [
-      "Commissione di gestione (0,20% l'anno): 0.47 USDC tolti dal rendimento del giorno",
-      "Commissione di performance (12% del rendimento): 1.19 USDC tolti dal rendimento del giorno",
-      "Accumulo: 8.27 USDC -> 0.00017495 BTC @ 47,265",
-      "Sottoscrizione: 1020 USDC @ quota 1.0310 -> 989.35 quote | sUSDe 293, USDY 363, sUSDS 363"
+      "Commissione di gestione (0,20% l'anno): 0.62 USDC tolti dal rendimento del giorno",
+      "Commissione di performance (12% del rendimento): 1.42 USDC tolti dal rendimento del giorno",
+      "Accumulo: 9.78 USDC -> 0.00020354 BTC @ 48,044",
+      "Nessun ingresso oggi"
     ]
   },
   "paniere": {
     "sUSDS": {
-      "qty": 35518.84505609156,
+      "qty": 35514.97348427907,
       "principal_usdc": 39807.500511900624
     },
     "USDY": {
-      "qty": 34381.86512808363,
+      "qty": 34378.3064636316,
       "principal_usdc": 39807.500511900624
     },
     "sUSDe": {
-      "qty": 18332.276436838303,
+      "qty": 18329.623187694793,
       "principal_usdc": 23190.184414003154
     }
   },
@@ -48,7 +48,7 @@
     "sUSDS": 0.3871
   },
   "scaglione": {
-    "aum": 106072.02,
+    "aum": 107118.08,
     "posizioni_max": 3,
     "tetto_emittente": 0.4
   },
@@ -61,9 +61,9 @@
   "hwm": 1.031913,
   "quota_sopra_massimo": false,
   "fee_gestione_arretrata": 0.0,
-  "fee_gestione_cum": 4.8893,
-  "fee_performance_cum": 11.7996,
+  "fee_gestione_cum": 5.5096,
+  "fee_performance_cum": 13.2176,
   "uscite_attive_dal": "2026-12-16",
-  "ultimo_ciclo_ts": "2026-12-23T07:06:26+00:00",
+  "ultimo_ciclo_ts": "2026-12-24T08:42:35+00:00",
   "commissione_uscita_cum": 0.5088
 }
