@@ -2,7 +2,7 @@
  "quote_totali": 60218.750251219535,
  "titoli": {
   "token": "USTB",
-  "qty": 4758.348005728359,
+  "qty": 4758.321932588601,
   "nav_migrazione": 11.251041,
   "data_migrazione": "2026-10-20"
  },
@@ -10,20 +10,20 @@
  "hwm": 1.0,
  "anno_quota": {
   "anno": 2026,
-  "quota": 0.989535
+  "quota": 0.989036
  },
  "ultima_uscita_mese": "2026-10",
- "fee_gestione_cum": 18.2244,
- "ultimo_ciclo": "2026-12-24",
+ "fee_gestione_cum": 18.5197,
+ "ultimo_ciclo": "2026-12-25",
  "y3_valido": {
-  "valore": 0.048600000000000004,
-  "data_dato": "2026-12-23",
-  "letto_il": "2026-12-24",
+  "valore": 0.048499999999999995,
+  "data_dato": "2026-12-24",
+  "letto_il": "2026-12-25",
   "fonte": "Tesoro USA 3 Yr"
  },
  "nav_ustb_ultimo": {
   "valore": 11.325101,
-  "data": "2026-12-24"
+  "data": "2026-12-25"
  },
  "commissione_uscita_cum": 4.6398,
  "nav_ciclo_prec": 11.325101,
