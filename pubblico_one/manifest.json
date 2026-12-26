@@ -1,8 +1,8 @@
 {
  "prodotto": "BYA One (paper test)",
- "sigillo_del": "2026-12-25T17:12:52+00:00",
- "digest_sha256": "66d569e905569d876dd8873662980649e5e1aa10808cbbc554f81def588083cf",
- "tx": "0x68502b8610a20ba944b4c79ed74ea84e4eaf12088896ad30578661523aab8a72",
+ "sigillo_del": "2026-12-26T16:17:46+00:00",
+ "digest_sha256": "b02a9517c870cd8ff354dc25a2c5f142e20b69e45ba378ac90dfc5e64e64d26e",
+ "tx": "0xd26a460768cb36dad3f0b9ffd116e3730c9d1d26d615ed3e9fb24d2dd9f9fa50",
  "ordine_concatenazione": [
   "registro_one.json",
   "operazioni_one.csv",
@@ -10,8 +10,8 @@
  ],
  "nota": "sigilli_one.csv e' com'era PRIMA della riga di questo sigillo (l'impronta copre lo stato precedente).",
  "sha256_singoli": {
-  "registro_one.json": "c5d2257d39838e8b8e135fa92b9308119f1443da45d8921b6b292d9496d663c2",
-  "operazioni_one.csv": "fcd17d7fbd6a6fbc8fb7dfb4bca6fd3a3286c97a613121bce913cd581865262c",
-  "sigilli_one.csv": "defe6acd7da22f4cbb3c8380102c66ab3cec8843eea0ba091f76e9ed27e96a71"
+  "registro_one.json": "e4c0181cb7dd1ee945f691874ef94a2f9ab6250b3b8da0b9764d6a492250b536",
+  "operazioni_one.csv": "c58c813aacf62e31259f62ff0266d3610164f162b180709596031bf54b0e2fe0",
+  "sigilli_one.csv": "535b777007fb7c9a3a2d30827d915d1214ddf31c20f0868cd72348f07cf2e430"
  }
 }
