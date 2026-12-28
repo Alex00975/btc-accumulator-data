@@ -1,5 +1,5 @@
 {
-  "quote_totali": 107140.4438927462,
+  "quote_totali": 109127.50377109936,
   "pt": [
     {
       "nome": "sUSDe",
@@ -10,30 +10,30 @@
       "scadenza": "2027-02-25"
     }
   ],
-  "btc_qty": 0.021093426755017842,
+  "btc_qty": 0.02128521374649468,
   "cassa_pt_usdc": 0.0,
-  "ultimo_ciclo": "2026-12-27",
+  "ultimo_ciclo": "2026-12-28",
   "eventi_giorno": {
-    "data": "2026-12-27",
+    "data": "2026-12-28",
     "eventi": [
-      "Commissione di gestione (0,20% l'anno): 0.52 USDC tolti dal rendimento del giorno",
-      "Commissione di performance (12% del rendimento): 1.25 USDC tolti dal rendimento del giorno",
-      "Accumulo: 8.67 USDC -> 0.00017563 BTC @ 49,369",
-      "Sottoscrizione: 2570 USDC @ quota 1.0318 -> 2490.86 quote | sUSDe 607, USDY 981, sUSDS 981"
+      "Commissione di gestione (0,20% l'anno): 0.57 USDC tolti dal rendimento del giorno",
+      "Commissione di performance (12% del rendimento): 1.34 USDC tolti dal rendimento del giorno",
+      "Accumulo: 9.28 USDC -> 0.00019179 BTC @ 48,404",
+      "Sottoscrizione: 2050 USDC @ quota 1.0317 -> 1987.06 quote | sUSDe 526, USDY 762, sUSDS 762"
     ]
   },
   "paniere": {
     "sUSDS": {
-      "qty": 36648.8961750528,
-      "principal_usdc": 41090.777659798805
+      "qty": 37324.814226238035,
+      "principal_usdc": 41852.71160273404
     },
     "USDY": {
-      "qty": 35475.54518103652,
-      "principal_usdc": 41090.77765979881
+      "qty": 36129.61759276145,
+      "principal_usdc": 41852.71160273404
     },
     "sUSDe": {
-      "qty": 18966.81024413724,
-      "principal_usdc": 24005.474298836245
+      "qty": 19380.14485127099,
+      "principal_usdc": 24531.606412965783
     }
   },
   "formazione": [
@@ -43,12 +43,12 @@
   ],
   "sfidanti": {},
   "pesi_target": {
-    "sUSDe": 0.2266,
-    "USDY": 0.3867,
-    "sUSDS": 0.3867
+    "sUSDe": 0.2271,
+    "USDY": 0.3865,
+    "sUSDS": 0.3865
   },
   "scaglione": {
-    "aum": 107974.71,
+    "aum": 110534.07,
     "posizioni_max": 3,
     "tetto_emittente": 0.4
   },
@@ -61,10 +61,10 @@
   "hwm": 1.031913,
   "quota_sopra_massimo": false,
   "fee_gestione_arretrata": 0.0,
-  "fee_gestione_cum": 7.2225,
-  "fee_performance_cum": 17.2125,
+  "fee_gestione_cum": 7.7969,
+  "fee_performance_cum": 18.5567,
   "uscite_attive_dal": "2026-12-16",
-  "ultimo_ciclo_ts": "2026-12-27T07:02:39+00:00",
+  "ultimo_ciclo_ts": "2026-12-28T06:01:15+00:00",
   "commissione_uscita_cum": 1.0687,
-  "seme_sorteggi": "BTCACC1 sorteggi 2026-12-27"
+  "seme_sorteggi": "BTCACC1 sorteggi 2026-12-28"
 }
