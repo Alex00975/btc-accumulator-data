@@ -10,29 +10,29 @@
       "scadenza": "2027-02-25"
     }
   ],
-  "btc_qty": 0.02128521374649468,
+  "btc_qty": 0.021497403530532037,
   "cassa_pt_usdc": 0.0,
-  "ultimo_ciclo": "2026-12-28",
+  "ultimo_ciclo": "2026-12-29",
   "eventi_giorno": {
-    "data": "2026-12-28",
+    "data": "2026-12-29",
     "eventi": [
-      "Commissione di gestione (0,20% l'anno): 0.57 USDC tolti dal rendimento del giorno",
-      "Commissione di performance (12% del rendimento): 1.34 USDC tolti dal rendimento del giorno",
-      "Accumulo: 9.28 USDC -> 0.00019179 BTC @ 48,404",
-      "Sottoscrizione: 2050 USDC @ quota 1.0317 -> 1987.06 quote | sUSDe 526, USDY 762, sUSDS 762"
+      "Commissione di gestione (0,20% l'anno): 0.67 USDC tolti dal rendimento del giorno",
+      "Commissione di performance (12% del rendimento): 1.49 USDC tolti dal rendimento del giorno",
+      "Accumulo: 10.24 USDC -> 0.00021219 BTC @ 48,262",
+      "Nessun ingresso oggi"
     ]
   },
   "paniere": {
     "sUSDS": {
-      "qty": 37324.814226238035,
+      "qty": 37320.66053017258,
       "principal_usdc": 41852.71160273404
     },
     "USDY": {
-      "qty": 36129.61759276145,
+      "qty": 36125.878404230454,
       "principal_usdc": 41852.71160273404
     },
     "sUSDe": {
-      "qty": 19380.14485127099,
+      "qty": 19377.45625714218,
       "principal_usdc": 24531.606412965783
     }
   },
@@ -48,7 +48,7 @@
     "sUSDS": 0.3865
   },
   "scaglione": {
-    "aum": 110534.07,
+    "aum": 112591.75,
     "posizioni_max": 3,
     "tetto_emittente": 0.4
   },
@@ -61,10 +61,10 @@
   "hwm": 1.031913,
   "quota_sopra_massimo": false,
   "fee_gestione_arretrata": 0.0,
-  "fee_gestione_cum": 7.7969,
-  "fee_performance_cum": 18.5567,
+  "fee_gestione_cum": 8.4626,
+  "fee_performance_cum": 20.044,
   "uscite_attive_dal": "2026-12-16",
-  "ultimo_ciclo_ts": "2026-12-28T06:01:15+00:00",
+  "ultimo_ciclo_ts": "2026-12-29T08:09:45+00:00",
   "commissione_uscita_cum": 1.0687,
-  "seme_sorteggi": "BTCACC1 sorteggi 2026-12-28"
+  "seme_sorteggi": "BTCACC1 sorteggi 2026-12-29"
 }
