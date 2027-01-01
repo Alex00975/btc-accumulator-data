@@ -2,7 +2,7 @@
  "prodotto": "BTC Accumulator",
  "stato": "live paper test (simulazione, nessun fondo reale)",
  "nota": "Ogni giornata e' sigillata on-chain su Sepolia: l'impronta del registro e' verificabile per sempre.",
- "generato_utc": "2026-12-31T14:54:52+00:00",
+ "generato_utc": "2027-01-01T15:24:57+00:00",
  "giorni": [
   {
    "data": "2026-07-23",
@@ -772,7 +772,7 @@
   {
    "data": "2026-11-06",
    "quota": 1.031443,
-   "quote_circolanti": 79760.67,
+   "quote_circolanti": 79760.68,
    "tvl_usdc": 82268.59,
    "btc_accumulati": 0.01189539,
    "sottoscrizioni_simulate_usdc": 1460.0,
@@ -781,7 +781,7 @@
   {
    "data": "2026-11-07",
    "quota": 1.031539,
-   "quote_circolanti": 79760.67,
+   "quote_circolanti": 79760.68,
    "tvl_usdc": 82276.25,
    "btc_accumulati": 0.01199634,
    "sottoscrizioni_simulate_usdc": 0.0,
@@ -790,7 +790,7 @@
   {
    "data": "2026-11-08",
    "quota": 1.031626,
-   "quote_circolanti": 79760.67,
+   "quote_circolanti": 79760.68,
    "tvl_usdc": 82283.19,
    "btc_accumulati": 0.01208765,
    "sottoscrizioni_simulate_usdc": 0.0,
@@ -799,7 +799,7 @@
   {
    "data": "2026-11-09",
    "quota": 1.031562,
-   "quote_circolanti": 79760.67,
+   "quote_circolanti": 79760.68,
    "tvl_usdc": 82278.08,
    "btc_accumulati": 0.01218487,
    "sottoscrizioni_simulate_usdc": 0.0,
@@ -1132,7 +1132,7 @@
   {
    "data": "2026-12-17",
    "quota": 1.029965,
-   "quote_circolanti": 99211.18,
+   "quote_circolanti": 99211.19,
    "tvl_usdc": 102184.05,
    "btc_accumulati": 0.01926349,
    "sottoscrizioni_simulate_usdc": 730.0,
@@ -1263,6 +1263,15 @@
    "btc_accumulati": 0.02182252,
    "sottoscrizioni_simulate_usdc": 0.0,
    "sigillo_tx": "0xec4a0dd1d7a4cf66dc159d846f2c142cf31c3ccb369b2a49f55ae14476445159"
+  },
+  {
+   "data": "2027-01-01",
+   "quota": 1.032204,
+   "quote_circolanti": 111417.23,
+   "tvl_usdc": 115005.31,
+   "btc_accumulati": 0.02193243,
+   "sottoscrizioni_simulate_usdc": 1410.0,
+   "sigillo_tx": "0xb5dd2095a09d315f8e3a57cdca0c8dcfd5fd907b5a66c03f8c4d274e74a88b40"
   }
  ]
 }
