@@ -10,21 +10,21 @@
       "scadenza": "2027-02-25"
     }
   ],
-  "btc_qty": 0.021932433552363007,
+  "btc_qty": 0.022088367537882805,
   "cassa_pt_usdc": 0.0,
-  "ultimo_ciclo": "2027-01-01",
+  "ultimo_ciclo": "2027-01-02",
   "eventi_giorno": {
-    "data": "2027-01-01",
+    "data": "2027-01-02",
     "eventi": [
-      "Commissione di gestione (0,20% l'anno): 0.55 USDC tolti dal rendimento del giorno",
-      "Commissione di performance (12% del rendimento): 0.81 USDC tolti dal rendimento del giorno",
-      "Accumulo: 5.42 USDC -> 0.00010991 BTC @ 49,345",
-      "Sottoscrizione: 1410 USDC @ quota 1.0322 -> 1366.01 quote | sUSDe 351, sUSDS 529, USDY 529"
+      "Commissione di gestione (0,20% l'anno): 0.75 USDC tolti dal rendimento del giorno",
+      "Commissione di performance (12% del rendimento): 1.10 USDC tolti dal rendimento del giorno",
+      "Accumulo: 7.35 USDC -> 0.00015593 BTC @ 47,127",
+      "Nessun ingresso oggi"
     ]
   },
   "paniere": {
     "sUSDS": {
-      "qty": 38093.85388460676,
+      "qty": 38089.1978392184,
       "principal_usdc": 42732.61097609958
     },
     "USDY": {
@@ -32,7 +32,7 @@
       "principal_usdc": 42732.61097609958
     },
     "sUSDe": {
-      "qty": 19858.993937047948,
+      "qty": 19855.85527904605,
       "principal_usdc": 25150.98595561265
     }
   },
@@ -48,7 +48,7 @@
     "USDY": 0.3862
   },
   "scaglione": {
-    "aum": 113595.35,
+    "aum": 114964.58,
     "posizioni_max": 3,
     "tetto_emittente": 0.4
   },
@@ -61,10 +61,10 @@
   "hwm": 1.032482,
   "quota_sopra_massimo": false,
   "fee_gestione_arretrata": 0.0,
-  "fee_gestione_cum": 10.2688,
-  "fee_performance_cum": 23.7582,
+  "fee_gestione_cum": 11.0155,
+  "fee_performance_cum": 24.8621,
   "uscite_attive_dal": "2026-12-16",
-  "ultimo_ciclo_ts": "2027-01-01T06:35:50+00:00",
+  "ultimo_ciclo_ts": "2027-01-02T11:18:26+00:00",
   "commissione_uscita_cum": 1.8626,
-  "seme_sorteggi": "BTCACC1 sorteggi 2027-01-01"
+  "seme_sorteggi": "BTCACC1 sorteggi 2027-01-02"
 }
